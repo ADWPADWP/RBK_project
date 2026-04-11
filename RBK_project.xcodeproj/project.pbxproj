@@ -7,42 +7,38 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		4A91D1472F87E13D00951BA1 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 4A91D1462F87E13D00951BA1 /* SnapKit */; };
-		4A91D1492F87E13D00951BA1 /* SnapKit-Dynamic in Frameworks */ = {isa = PBXBuildFile; productRef = 4A91D1482F87E13D00951BA1 /* SnapKit-Dynamic */; };
+		4AC8BB0B2F8A900600E134A2 /* SF-Pro-Display-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = 4AC8BAFE2F8A900600E134A2 /* SF-Pro-Display-Light.otf */; };
+		4AC8BB0C2F8A900600E134A2 /* SF-Pro-Display-Medium.otf in Resources */ = {isa = PBXBuildFile; fileRef = 4AC8BAFF2F8A900600E134A2 /* SF-Pro-Display-Medium.otf */; };
+		4AC8BB0D2F8A900600E134A2 /* SF-Pro-Display-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 4AC8BB002F8A900600E134A2 /* SF-Pro-Display-Regular.otf */; };
+		4AC8BB0E2F8A900600E134A2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4AC8BB022F8A900600E134A2 /* Assets.xcassets */; };
+		4AC8BB102F8A900600E134A2 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4AC8BB072F8A900600E134A2 /* LaunchScreen.storyboard */; };
+		4AC8BB112F8A900600E134A2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB042F8A900600E134A2 /* AppDelegate.swift */; };
+		4AC8BB122F8A900600E134A2 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB082F8A900600E134A2 /* SceneDelegate.swift */; };
+		4AC8BB132F8A900600E134A2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB092F8A900600E134A2 /* ViewController.swift */; };
+		4AC8BB1B2F8A921A00E134A2 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 4AC8BB1A2F8A921A00E134A2 /* SnapKit */; };
+		4AC8BB252F8A9BB700E134A2 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		4A91D12D2F87E07000951BA1 /* RBK_project.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RBK_project.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4AC8BAFE2F8A900600E134A2 /* SF-Pro-Display-Light.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SF-Pro-Display-Light.otf"; sourceTree = "<group>"; };
+		4AC8BAFF2F8A900600E134A2 /* SF-Pro-Display-Medium.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SF-Pro-Display-Medium.otf"; sourceTree = "<group>"; };
+		4AC8BB002F8A900600E134A2 /* SF-Pro-Display-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SF-Pro-Display-Regular.otf"; sourceTree = "<group>"; };
+		4AC8BB022F8A900600E134A2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4AC8BB042F8A900600E134A2 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		4AC8BB052F8A900600E134A2 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4AC8BB062F8A900600E134A2 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		4AC8BB082F8A900600E134A2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		4AC8BB092F8A900600E134A2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		4A91D13F2F87E07200951BA1 /* Exceptions for "RBK_project" folder in "RBK_project" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 4A91D12C2F87E07000951BA1 /* RBK_project */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		4A91D12F2F87E07000951BA1 /* RBK_project */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				4A91D13F2F87E07200951BA1 /* Exceptions for "RBK_project" folder in "RBK_project" target */,
-			);
-			path = RBK_project;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		4A91D12A2F87E07000951BA1 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4A91D1472F87E13D00951BA1 /* SnapKit in Frameworks */,
-				4A91D1492F87E13D00951BA1 /* SnapKit-Dynamic in Frameworks */,
+				4AC8BB1B2F8A921A00E134A2 /* SnapKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -52,7 +48,7 @@
 		4A91D1242F87E07000951BA1 = {
 			isa = PBXGroup;
 			children = (
-				4A91D12F2F87E07000951BA1 /* RBK_project */,
+				4AC8BB0A2F8A900600E134A2 /* RBK_project */,
 				4A91D12E2F87E07000951BA1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -63,6 +59,95 @@
 				4A91D12D2F87E07000951BA1 /* RBK_project.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		4AC8BB012F8A900600E134A2 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BAFE2F8A900600E134A2 /* SF-Pro-Display-Light.otf */,
+				4AC8BAFF2F8A900600E134A2 /* SF-Pro-Display-Medium.otf */,
+				4AC8BB002F8A900600E134A2 /* SF-Pro-Display-Regular.otf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		4AC8BB032F8A900600E134A2 /* Resourses */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB012F8A900600E134A2 /* Fonts */,
+				4AC8BB022F8A900600E134A2 /* Assets.xcassets */,
+			);
+			path = Resourses;
+			sourceTree = "<group>";
+		};
+		4AC8BB0A2F8A900600E134A2 /* RBK_project */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB1C2F8A9A2900E134A2 /* App */,
+				4AC8BB1D2F8A9A3E00E134A2 /* Core */,
+				4AC8BB222F8A9A9D00E134A2 /* Features */,
+				4AC8BB032F8A900600E134A2 /* Resourses */,
+				4AC8BB052F8A900600E134A2 /* Info.plist */,
+				4AC8BB072F8A900600E134A2 /* LaunchScreen.storyboard */,
+				4AC8BB092F8A900600E134A2 /* ViewController.swift */,
+			);
+			path = RBK_project;
+			sourceTree = "<group>";
+		};
+		4AC8BB1C2F8A9A2900E134A2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */,
+				4AC8BB042F8A900600E134A2 /* AppDelegate.swift */,
+				4AC8BB082F8A900600E134A2 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		4AC8BB1D2F8A9A3E00E134A2 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB232F8A9BA000E134A2 /* Services */,
+				4AC8BB212F8A9A7700E134A2 /* UIComponents */,
+				4AC8BB1F2F8A9A5000E134A2 /* Extensions */,
+				4AC8BB1E2F8A9A4800E134A2 /* Network */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		4AC8BB1E2F8A9A4800E134A2 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		4AC8BB1F2F8A9A5000E134A2 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		4AC8BB212F8A9A7700E134A2 /* UIComponents */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = UIComponents;
+			sourceTree = "<group>";
+		};
+		4AC8BB222F8A9A9D00E134A2 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		4AC8BB232F8A9BA000E134A2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -80,13 +165,9 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				4A91D12F2F87E07000951BA1 /* RBK_project */,
-			);
 			name = RBK_project;
 			packageProductDependencies = (
-				4A91D1462F87E13D00951BA1 /* SnapKit */,
-				4A91D1482F87E13D00951BA1 /* SnapKit-Dynamic */,
+				4AC8BB1A2F8A921A00E134A2 /* SnapKit */,
 			);
 			productName = RBK_project;
 			productReference = 4A91D12D2F87E07000951BA1 /* RBK_project.app */;
@@ -117,7 +198,7 @@
 			mainGroup = 4A91D1242F87E07000951BA1;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				4A91D1452F87E13D00951BA1 /* XCRemoteSwiftPackageReference "SnapKit" */,
+				4AC8BB192F8A921A00E134A2 /* XCRemoteSwiftPackageReference "SnapKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 4A91D12E2F87E07000951BA1 /* Products */;
@@ -134,6 +215,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4AC8BB0B2F8A900600E134A2 /* SF-Pro-Display-Light.otf in Resources */,
+				4AC8BB0C2F8A900600E134A2 /* SF-Pro-Display-Medium.otf in Resources */,
+				4AC8BB0D2F8A900600E134A2 /* SF-Pro-Display-Regular.otf in Resources */,
+				4AC8BB0E2F8A900600E134A2 /* Assets.xcassets in Resources */,
+				4AC8BB102F8A900600E134A2 /* LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -144,10 +230,25 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4AC8BB112F8A900600E134A2 /* AppDelegate.swift in Sources */,
+				4AC8BB122F8A900600E134A2 /* SceneDelegate.swift in Sources */,
+				4AC8BB252F8A9BB700E134A2 /* DIContainer.swift in Sources */,
+				4AC8BB132F8A900600E134A2 /* ViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		4AC8BB072F8A900600E134A2 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				4AC8BB062F8A900600E134A2 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
 		4A91D1412F87E07200951BA1 /* Debug */ = {
@@ -365,7 +466,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		4A91D1452F87E13D00951BA1 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+		4AC8BB192F8A921A00E134A2 /* XCRemoteSwiftPackageReference "SnapKit" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/SnapKit/SnapKit";
 			requirement = {
@@ -376,15 +477,10 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		4A91D1462F87E13D00951BA1 /* SnapKit */ = {
+		4AC8BB1A2F8A921A00E134A2 /* SnapKit */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 4A91D1452F87E13D00951BA1 /* XCRemoteSwiftPackageReference "SnapKit" */;
+			package = 4AC8BB192F8A921A00E134A2 /* XCRemoteSwiftPackageReference "SnapKit" */;
 			productName = SnapKit;
-		};
-		4A91D1482F87E13D00951BA1 /* SnapKit-Dynamic */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 4A91D1452F87E13D00951BA1 /* XCRemoteSwiftPackageReference "SnapKit" */;
-			productName = "SnapKit-Dynamic";
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
