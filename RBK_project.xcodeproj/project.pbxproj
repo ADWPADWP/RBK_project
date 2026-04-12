@@ -21,6 +21,9 @@
 		4AC8BB2C2F8BAC2200E134A2 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB2B2F8BAC1500E134A2 /* Endpoint.swift */; };
 		4AC8BB2E2F8BADCC00E134A2 /* NetworkServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB2D2F8BADBF00E134A2 /* NetworkServiceProtocol.swift */; };
 		4AC8BB302F8BADF500E134A2 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB2F2F8BADE500E134A2 /* NetworkService.swift */; };
+		4AC8BB332F8BB5AF00E134A2 /* WeatherEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB322F8BB59D00E134A2 /* WeatherEndpoint.swift */; };
+		4AC8BB352F8BB68300E134A2 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB342F8BB67F00E134A2 /* Constant.swift */; };
+		4AC8BB382F8BB7AE00E134A2 /* WeatherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB372F8BB7A900E134A2 /* WeatherModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -39,6 +42,9 @@
 		4AC8BB2B2F8BAC1500E134A2 /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
 		4AC8BB2D2F8BADBF00E134A2 /* NetworkServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkServiceProtocol.swift; sourceTree = "<group>"; };
 		4AC8BB2F2F8BADE500E134A2 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		4AC8BB322F8BB59D00E134A2 /* WeatherEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherEndpoint.swift; sourceTree = "<group>"; };
+		4AC8BB342F8BB67F00E134A2 /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
+		4AC8BB372F8BB7A900E134A2 /* WeatherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -91,6 +97,7 @@
 		4AC8BB0A2F8A900600E134A2 /* RBK_project */ = {
 			isa = PBXGroup;
 			children = (
+				4AC8BB362F8BB7A300E134A2 /* Model */,
 				4AC8BB1C2F8A9A2900E134A2 /* App */,
 				4AC8BB1D2F8A9A3E00E134A2 /* Core */,
 				4AC8BB222F8A9A9D00E134A2 /* Features */,
@@ -119,6 +126,7 @@
 				4AC8BB212F8A9A7700E134A2 /* UIComponents */,
 				4AC8BB1F2F8A9A5000E134A2 /* Extensions */,
 				4AC8BB1E2F8A9A4800E134A2 /* Network */,
+				4AC8BB342F8BB67F00E134A2 /* Constant.swift */,
 			);
 			path = Core;
 			sourceTree = "<group>";
@@ -126,6 +134,7 @@
 		4AC8BB1E2F8A9A4800E134A2 /* Network */ = {
 			isa = PBXGroup;
 			children = (
+				4AC8BB312F8BB59600E134A2 /* Endpoints */,
 				4AC8BB2F2F8BADE500E134A2 /* NetworkService.swift */,
 				4AC8BB2D2F8BADBF00E134A2 /* NetworkServiceProtocol.swift */,
 				4AC8BB2B2F8BAC1500E134A2 /* Endpoint.swift */,
@@ -160,6 +169,22 @@
 			children = (
 			);
 			path = Services;
+			sourceTree = "<group>";
+		};
+		4AC8BB312F8BB59600E134A2 /* Endpoints */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB322F8BB59D00E134A2 /* WeatherEndpoint.swift */,
+			);
+			path = Endpoints;
+			sourceTree = "<group>";
+		};
+		4AC8BB362F8BB7A300E134A2 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB372F8BB7A900E134A2 /* WeatherModel.swift */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -244,12 +269,15 @@
 			files = (
 				4AC8BB112F8A900600E134A2 /* AppDelegate.swift in Sources */,
 				4AC8BB122F8A900600E134A2 /* SceneDelegate.swift in Sources */,
+				4AC8BB332F8BB5AF00E134A2 /* WeatherEndpoint.swift in Sources */,
 				4AC8BB302F8BADF500E134A2 /* NetworkService.swift in Sources */,
 				4AC8BB252F8A9BB700E134A2 /* DIContainer.swift in Sources */,
 				4AC8BB2E2F8BADCC00E134A2 /* NetworkServiceProtocol.swift in Sources */,
 				4AC8BB132F8A900600E134A2 /* ViewController.swift in Sources */,
+				4AC8BB352F8BB68300E134A2 /* Constant.swift in Sources */,
 				4AC8BB2C2F8BAC2200E134A2 /* Endpoint.swift in Sources */,
 				4AC8BB2A2F8BA74100E134A2 /* NetworkError.swift in Sources */,
+				4AC8BB382F8BB7AE00E134A2 /* WeatherModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -278,7 +306,6 @@
 				INFOPLIST_FILE = RBK_project/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
@@ -314,7 +341,6 @@
 				INFOPLIST_FILE = RBK_project/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
