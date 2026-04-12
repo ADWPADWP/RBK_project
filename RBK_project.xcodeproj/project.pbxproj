@@ -24,6 +24,8 @@
 		4AC8BB332F8BB5AF00E134A2 /* WeatherEndpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB322F8BB59D00E134A2 /* WeatherEndpoint.swift */; };
 		4AC8BB352F8BB68300E134A2 /* Constant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB342F8BB67F00E134A2 /* Constant.swift */; };
 		4AC8BB382F8BB7AE00E134A2 /* WeatherModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB372F8BB7A900E134A2 /* WeatherModel.swift */; };
+		4AC8BB3B2F8BC1B700E134A2 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB3A2F8BC1AD00E134A2 /* WeatherService.swift */; };
+		4AC8BB3D2F8BC35300E134A2 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB3C2F8BC34F00E134A2 /* WeatherViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -45,6 +47,8 @@
 		4AC8BB322F8BB59D00E134A2 /* WeatherEndpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherEndpoint.swift; sourceTree = "<group>"; };
 		4AC8BB342F8BB67F00E134A2 /* Constant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constant.swift; sourceTree = "<group>"; };
 		4AC8BB372F8BB7A900E134A2 /* WeatherModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherModel.swift; sourceTree = "<group>"; };
+		4AC8BB3A2F8BC1AD00E134A2 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		4AC8BB3C2F8BC34F00E134A2 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -97,6 +101,8 @@
 		4AC8BB0A2F8A900600E134A2 /* RBK_project */ = {
 			isa = PBXGroup;
 			children = (
+				4AC8BB232F8A9BA000E134A2 /* Services */,
+				4AC8BB392F8BC16500E134A2 /* DI */,
 				4AC8BB362F8BB7A300E134A2 /* Model */,
 				4AC8BB1C2F8A9A2900E134A2 /* App */,
 				4AC8BB1D2F8A9A3E00E134A2 /* Core */,
@@ -105,6 +111,7 @@
 				4AC8BB052F8A900600E134A2 /* Info.plist */,
 				4AC8BB072F8A900600E134A2 /* LaunchScreen.storyboard */,
 				4AC8BB092F8A900600E134A2 /* ViewController.swift */,
+				4AC8BB3C2F8BC34F00E134A2 /* WeatherViewModel.swift */,
 			);
 			path = RBK_project;
 			sourceTree = "<group>";
@@ -112,7 +119,6 @@
 		4AC8BB1C2F8A9A2900E134A2 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */,
 				4AC8BB042F8A900600E134A2 /* AppDelegate.swift */,
 				4AC8BB082F8A900600E134A2 /* SceneDelegate.swift */,
 			);
@@ -122,7 +128,6 @@
 		4AC8BB1D2F8A9A3E00E134A2 /* Core */ = {
 			isa = PBXGroup;
 			children = (
-				4AC8BB232F8A9BA000E134A2 /* Services */,
 				4AC8BB212F8A9A7700E134A2 /* UIComponents */,
 				4AC8BB1F2F8A9A5000E134A2 /* Extensions */,
 				4AC8BB1E2F8A9A4800E134A2 /* Network */,
@@ -167,6 +172,7 @@
 		4AC8BB232F8A9BA000E134A2 /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				4AC8BB3A2F8BC1AD00E134A2 /* WeatherService.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -185,6 +191,14 @@
 				4AC8BB372F8BB7A900E134A2 /* WeatherModel.swift */,
 			);
 			path = Model;
+			sourceTree = "<group>";
+		};
+		4AC8BB392F8BC16500E134A2 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */,
+			);
+			path = DI;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -271,7 +285,9 @@
 				4AC8BB122F8A900600E134A2 /* SceneDelegate.swift in Sources */,
 				4AC8BB332F8BB5AF00E134A2 /* WeatherEndpoint.swift in Sources */,
 				4AC8BB302F8BADF500E134A2 /* NetworkService.swift in Sources */,
+				4AC8BB3B2F8BC1B700E134A2 /* WeatherService.swift in Sources */,
 				4AC8BB252F8A9BB700E134A2 /* DIContainer.swift in Sources */,
+				4AC8BB3D2F8BC35300E134A2 /* WeatherViewModel.swift in Sources */,
 				4AC8BB2E2F8BADCC00E134A2 /* NetworkServiceProtocol.swift in Sources */,
 				4AC8BB132F8A900600E134A2 /* ViewController.swift in Sources */,
 				4AC8BB352F8BB68300E134A2 /* Constant.swift in Sources */,
