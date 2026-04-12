@@ -8,7 +8,6 @@
 import UIKit
 
 class ViewController: UIViewController {
-    let networkService = NetworkService()
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .orange
