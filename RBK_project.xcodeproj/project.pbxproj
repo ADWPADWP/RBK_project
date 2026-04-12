@@ -17,6 +17,10 @@
 		4AC8BB132F8A900600E134A2 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB092F8A900600E134A2 /* ViewController.swift */; };
 		4AC8BB1B2F8A921A00E134A2 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 4AC8BB1A2F8A921A00E134A2 /* SnapKit */; };
 		4AC8BB252F8A9BB700E134A2 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */; };
+		4AC8BB2A2F8BA74100E134A2 /* NetworkError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB292F8BA73400E134A2 /* NetworkError.swift */; };
+		4AC8BB2C2F8BAC2200E134A2 /* Endpoint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB2B2F8BAC1500E134A2 /* Endpoint.swift */; };
+		4AC8BB2E2F8BADCC00E134A2 /* NetworkServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB2D2F8BADBF00E134A2 /* NetworkServiceProtocol.swift */; };
+		4AC8BB302F8BADF500E134A2 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB2F2F8BADE500E134A2 /* NetworkService.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,6 +35,10 @@
 		4AC8BB082F8A900600E134A2 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		4AC8BB092F8A900600E134A2 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
 		4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		4AC8BB292F8BA73400E134A2 /* NetworkError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkError.swift; sourceTree = "<group>"; };
+		4AC8BB2B2F8BAC1500E134A2 /* Endpoint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Endpoint.swift; sourceTree = "<group>"; };
+		4AC8BB2D2F8BADBF00E134A2 /* NetworkServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkServiceProtocol.swift; sourceTree = "<group>"; };
+		4AC8BB2F2F8BADE500E134A2 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -118,6 +126,10 @@
 		4AC8BB1E2F8A9A4800E134A2 /* Network */ = {
 			isa = PBXGroup;
 			children = (
+				4AC8BB2F2F8BADE500E134A2 /* NetworkService.swift */,
+				4AC8BB2D2F8BADBF00E134A2 /* NetworkServiceProtocol.swift */,
+				4AC8BB2B2F8BAC1500E134A2 /* Endpoint.swift */,
+				4AC8BB292F8BA73400E134A2 /* NetworkError.swift */,
 			);
 			path = Network;
 			sourceTree = "<group>";
@@ -232,8 +244,12 @@
 			files = (
 				4AC8BB112F8A900600E134A2 /* AppDelegate.swift in Sources */,
 				4AC8BB122F8A900600E134A2 /* SceneDelegate.swift in Sources */,
+				4AC8BB302F8BADF500E134A2 /* NetworkService.swift in Sources */,
 				4AC8BB252F8A9BB700E134A2 /* DIContainer.swift in Sources */,
+				4AC8BB2E2F8BADCC00E134A2 /* NetworkServiceProtocol.swift in Sources */,
 				4AC8BB132F8A900600E134A2 /* ViewController.swift in Sources */,
+				4AC8BB2C2F8BAC2200E134A2 /* Endpoint.swift in Sources */,
+				4AC8BB2A2F8BA74100E134A2 /* NetworkError.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
