@@ -28,6 +28,7 @@
 		4AC8BB3D2F8BC35300E134A2 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB3C2F8BC34F00E134A2 /* WeatherViewModel.swift */; };
 		4AC8BB3F2F8BFE6200E134A2 /* AppTextStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB3E2F8BFE5900E134A2 /* AppTextStyle.swift */; };
 		4AC8BB412F8C08C800E134A2 /* AppColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB402F8C08C200E134A2 /* AppColor.swift */; };
+		4AC8BB442F8C56B700E134A2 /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AC8BB432F8C56B100E134A2 /* LocationManager.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -53,6 +54,7 @@
 		4AC8BB3C2F8BC34F00E134A2 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
 		4AC8BB3E2F8BFE5900E134A2 /* AppTextStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTextStyle.swift; sourceTree = "<group>"; };
 		4AC8BB402F8C08C200E134A2 /* AppColor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColor.swift; sourceTree = "<group>"; };
+		4AC8BB432F8C56B100E134A2 /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -132,6 +134,7 @@
 		4AC8BB1D2F8A9A3E00E134A2 /* Core */ = {
 			isa = PBXGroup;
 			children = (
+				4AC8BB422F8C569800E134A2 /* Location */,
 				4AC8BB212F8A9A7700E134A2 /* UI */,
 				4AC8BB1F2F8A9A5000E134A2 /* Extensions */,
 				4AC8BB1E2F8A9A4800E134A2 /* Network */,
@@ -205,6 +208,14 @@
 				4AC8BB242F8A9BB600E134A2 /* DIContainer.swift */,
 			);
 			path = DI;
+			sourceTree = "<group>";
+		};
+		4AC8BB422F8C569800E134A2 /* Location */ = {
+			isa = PBXGroup;
+			children = (
+				4AC8BB432F8C56B100E134A2 /* LocationManager.swift */,
+			);
+			path = Location;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -291,6 +302,7 @@
 				4AC8BB122F8A900600E134A2 /* SceneDelegate.swift in Sources */,
 				4AC8BB332F8BB5AF00E134A2 /* WeatherEndpoint.swift in Sources */,
 				4AC8BB302F8BADF500E134A2 /* NetworkService.swift in Sources */,
+				4AC8BB442F8C56B700E134A2 /* LocationManager.swift in Sources */,
 				4AC8BB3B2F8BC1B700E134A2 /* WeatherService.swift in Sources */,
 				4AC8BB252F8A9BB700E134A2 /* DIContainer.swift in Sources */,
 				4AC8BB3F2F8BFE6200E134A2 /* AppTextStyle.swift in Sources */,

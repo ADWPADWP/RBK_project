@@ -15,7 +15,15 @@ extension DIContainer {
     }
     func makeWeatherViewModel() -> WeatherViewModel {
         let service = makeWeatherService()
-        return WeatherViewModel(service: service)
+        let location = makeLocationManager()
+        return WeatherViewModel(service: service, location: location)
     }
 }
 
+
+extension DIContainer {
+    
+    func makeLocationManager() -> LocationManagerProtocol {
+        LocationManager()
+    }
+}

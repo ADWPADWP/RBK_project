@@ -18,7 +18,7 @@ extension AppTextStyle {
             string: text,
             attributes: [
                 .font: font,
-                .foregroundColor: color,
+                .foregroundColor: color.uiColor,
                 .paragraphStyle: paragraph
             ]
         )
