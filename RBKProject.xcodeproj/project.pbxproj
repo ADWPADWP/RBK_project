@@ -32,7 +32,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		4A91D12D2F87E07000951BA1 /* RBK_project.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RBK_project.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4A91D12D2F87E07000951BA1 /* RBKProject.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RBKProject.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4AC8BAFE2F8A900600E134A2 /* SF-Pro-Display-Light.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SF-Pro-Display-Light.otf"; sourceTree = "<group>"; };
 		4AC8BAFF2F8A900600E134A2 /* SF-Pro-Display-Medium.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SF-Pro-Display-Medium.otf"; sourceTree = "<group>"; };
 		4AC8BB002F8A900600E134A2 /* SF-Pro-Display-Regular.otf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "SF-Pro-Display-Regular.otf"; sourceTree = "<group>"; };
@@ -72,7 +72,7 @@
 		4A91D1242F87E07000951BA1 = {
 			isa = PBXGroup;
 			children = (
-				4AC8BB0A2F8A900600E134A2 /* RBK_project */,
+				4AC8BB0A2F8A900600E134A2 /* RBKProject */,
 				4A91D12E2F87E07000951BA1 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -80,7 +80,7 @@
 		4A91D12E2F87E07000951BA1 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				4A91D12D2F87E07000951BA1 /* RBK_project.app */,
+				4A91D12D2F87E07000951BA1 /* RBKProject.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -104,7 +104,7 @@
 			path = Resourses;
 			sourceTree = "<group>";
 		};
-		4AC8BB0A2F8A900600E134A2 /* RBK_project */ = {
+		4AC8BB0A2F8A900600E134A2 /* RBKProject */ = {
 			isa = PBXGroup;
 			children = (
 				4AC8BB232F8A9BA000E134A2 /* Services */,
@@ -119,7 +119,7 @@
 				4AC8BB092F8A900600E134A2 /* ViewController.swift */,
 				4AC8BB3C2F8BC34F00E134A2 /* WeatherViewModel.swift */,
 			);
-			path = RBK_project;
+			path = RBKProject;
 			sourceTree = "<group>";
 		};
 		4AC8BB1C2F8A9A2900E134A2 /* App */ = {
@@ -221,9 +221,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		4A91D12C2F87E07000951BA1 /* RBK_project */ = {
+		4A91D12C2F87E07000951BA1 /* RBKProject */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 4A91D1402F87E07200951BA1 /* Build configuration list for PBXNativeTarget "RBK_project" */;
+			buildConfigurationList = 4A91D1402F87E07200951BA1 /* Build configuration list for PBXNativeTarget "RBKProject" */;
 			buildPhases = (
 				4A91D1292F87E07000951BA1 /* Sources */,
 				4A91D12A2F87E07000951BA1 /* Frameworks */,
@@ -233,12 +233,12 @@
 			);
 			dependencies = (
 			);
-			name = RBK_project;
+			name = RBKProject;
 			packageProductDependencies = (
 				4AC8BB1A2F8A921A00E134A2 /* SnapKit */,
 			);
 			productName = RBK_project;
-			productReference = 4A91D12D2F87E07000951BA1 /* RBK_project.app */;
+			productReference = 4A91D12D2F87E07000951BA1 /* RBKProject.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -256,7 +256,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 4A91D1282F87E07000951BA1 /* Build configuration list for PBXProject "RBK_project" */;
+			buildConfigurationList = 4A91D1282F87E07000951BA1 /* Build configuration list for PBXProject "RBKProject" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -273,7 +273,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4A91D12C2F87E07000951BA1 /* RBK_project */,
+				4A91D12C2F87E07000951BA1 /* RBKProject */,
 			);
 		};
 /* End PBXProject section */
@@ -339,7 +339,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = RBK_project/Info.plist;
+				INFOPLIST_FILE = RBKProject/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -350,7 +350,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "park.RBK-project";
+				PRODUCT_BUNDLE_IDENTIFIER = park.RBKProject;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -374,7 +374,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = RBK_project/Info.plist;
+				INFOPLIST_FILE = RBKProject/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -385,7 +385,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "park.RBK-project";
+				PRODUCT_BUNDLE_IDENTIFIER = park.RBKProject;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -523,7 +523,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		4A91D1282F87E07000951BA1 /* Build configuration list for PBXProject "RBK_project" */ = {
+		4A91D1282F87E07000951BA1 /* Build configuration list for PBXProject "RBKProject" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4A91D1432F87E07200951BA1 /* Debug */,
@@ -532,7 +532,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		4A91D1402F87E07200951BA1 /* Build configuration list for PBXNativeTarget "RBK_project" */ = {
+		4A91D1402F87E07200951BA1 /* Build configuration list for PBXNativeTarget "RBKProject" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				4A91D1412F87E07200951BA1 /* Debug */,
